@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mordus-st-julien.netlify.app/sitemap.xml
